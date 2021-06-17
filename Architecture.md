@@ -1,2 +1,4 @@
 # Architecture
-## 20210617
+## 20210617 Architecture VSD diagram
+![https://github.com/ised-isde-canada/cbmdsp-cp-sp-overall-architecture/blob/master/documents/CB%20SP%20Arch_detailed_full_20210617.png](Architecture Diagram - 20210617)
+
