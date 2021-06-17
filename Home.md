@@ -1,1 +1,2 @@
-Welcome to the cbmdsp-cp-sp-overall-architecture wiki!
+TOC
+[Architecture](https://github.com/ised-isde-canada/cbmdsp-cp-sp-overall-architecture/wiki/Architecture)
