@@ -8,4 +8,6 @@ https://github.com/ised-isde-canada/cbmdsp-cp-sp-overall-architecture/issues/9
 ## High Level Architecture diagram subset
 ![High level architecture](https://github.com/ised-isde-canada/cbmdsp-cp-sp-overall-architecture/blob/master/documents/CB%20SP%20Arch_detailed_small_highlight_20210617.png)
 
+## State Diagram
+![State Diagram](https://github.com/ised-isde-canada/cbmdsp-cp-sp-overall-architecture/blob/master/documents/cb_sp_state_diagram.png)
 
