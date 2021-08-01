@@ -11,3 +11,11 @@ https://github.com/ised-isde-canada/cbmdsp-cp-sp-overall-architecture/issues/9
 ## State Diagram
 ![State Diagram](https://github.com/ised-isde-canada/cbmdsp-cp-sp-overall-architecture/blob/master/documents/cb_sp_state_diagram.png)
 
+## Throughput Notes
+
+## AWS CLI - S3 sync
+
+`aws s3 mb s3://upload-weather-lightning --region=us-east-1 `
+`aws s3 sync /Volumes/8tb/radar/_radar_unprocessed_image_to_persist/tgz/ s3://upload-weather-lightning `
+`upload: ./radar_atl.tgz to s3://upload-weather-lightning/radar_atl.tgz              `
+`Completed 179.8 MiB/~28.2 GiB (3.6 MiB/s) with ~5 file(s) remaining (calculating...) `
