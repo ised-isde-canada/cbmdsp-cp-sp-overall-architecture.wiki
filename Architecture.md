@@ -15,6 +15,8 @@ https://github.com/ised-isde-canada/cbmdsp-cp-sp-overall-architecture/issues/9
 
 ## AWS CLI - S3 sync
 
+271,435,582,185 bytes (271.44 GB on disk) for 61 items
+
 `aws s3 mb s3://upload-weather-lightning --region=us-east-1 `
 
 `aws s3 sync /Volumes/8tb/radar/_radar_unprocessed_image_to_persist/tgz/ s3://upload-weather-lightning `
